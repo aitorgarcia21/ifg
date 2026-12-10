@@ -1,23 +1,23 @@
-# IFG for Claude
+# IFG European Tax Law for Claude
 
-**Tax law for your AI.** Official tax texts at the date of the facts, with applicability status, historical versions and a clickable link to each official publisher. IFG is a documentary research infrastructure: it delivers the exact texts; the legal analysis stays yours.
+**European tax and customs law, in force at the date of the facts.** Primary legal texts dated to the tax or customs event, with applicability status, historical and announced future versions, verified quotes, and clickable links to each source publisher. IFG is a documentary research infrastructure: it delivers and verifies the exact texts; the legal analysis stays yours.
 
-IFG connects Claude, ChatGPT, Mistral and Microsoft Copilot to official tax and customs sources across **33 European countries** (all **27 EU Member States** including **France** and its overseas territories, **Switzerland** and its 26 cantons, **Germany** and its 16 Länder, **Belgium** and its regions, the **United Kingdom**, **Norway**, **Monaco**, **Andorra** and its parishes, and **Liechtenstein**), plus **3,617 bilateral tax treaties and protocols** (with MLI per-tax effective dates), **EU tax law**, **OECD Model Commentaries**, the **UN Model**, and **over 1.06 million EU and UK Binding Tariff Information (EBTI / ATaR) customs rulings**: codes and laws, administrative doctrine (including historical BOFiP versions), rulings, case law, forms and parliamentary history.
+IFG connects Claude, ChatGPT, and Microsoft 365 Copilot to European tax and customs law across European Union Member States (including French overseas territories), Switzerland (federal and cantonal law), Germany (federal and regional levels), Belgium (federal and regional levels), the United Kingdom, Norway, Monaco, Andorra (and its parishes), and Liechtenstein, plus bilateral tax treaties and protocols (with MLI per-tax effective dates), European Union tax and customs directives and regulations, OECD Model Commentaries, the UN Model, and European Binding Tariff Information (EBTI / RTC) customs rulings: tax codes and statutes, implementing decrees, administrative doctrine (including historical BOFiP versions), advance rulings, CJEU and national supreme court case law, forms, and parliamentary history.
 
-- Every text comes from its official publisher, with `verification: verified` and a clickable citation link carrying the version date.
-- Point-in-time reading: the exact wording applicable on the date of the tax event, with past versions and announced future changes.
-- Cross-border assembly: bilateral treaty, MLI reservations and per-tax effective dates, EU directives and domestic rules assembled in one read-only call (`cross_border_sources`).
-- Quote verification: `check_sources` verifies every quoted passage against the official text at that date and issues a signed verification receipt.
-- Zero query retention: hosted in the European Union, read-only tools authenticated via OAuth 2.1 with PKCE.
-- Honest gaps: a missing or unproven text is reported as an explicit gap, never invented.
+- **Exact publisher text**: each provision carries its verification status and a clickable citation link at the version date.
+- **Point-in-time reading**: the exact wording applicable on the date of the facts, with historical versions and announced future amendments.
+- **Cross-border assembly**: domestic rules, EU directives, bilateral treaty, MLI reservations, and per-tax effective dates assembled in one read-only call (`cross_border_sources`).
+- **Quote verification**: `check_sources` re-reads every cited text at the date of the facts, verifies quoted passages verbatim, and renders the IFG verification card directly inside Claude.
+- **Enterprise privacy**: hosted in the European Union, authenticated via OAuth 2.1 with PKCE, zero retention of client queries.
+- **Transparent gaps**: missing or unproven items are declared explicitly rather than inferred.
 
 ## What the plugin contains
 
-- **MCP server** `ifg` at `https://ifg.tax/v1/mcp` (Streamable HTTP, OAuth 2.1 with PKCE). Eight tools: `search_authority`, `get_authority`, `browse_instrument`, `cross_border_sources`, `changes_since`, `check_sources`, `coverage` (all read-only) and `report_issue` (reports a suspected source discrepancy without client facts).
-- **Skill `tax-research`** (`/ifg:tax-research`): research method (find, assemble cross-border rules, read at the right date, answer like a tax professional with each text named in the sentence and linked to its official version, verify quotes and respect gaps).
+- **MCP server** `ifg` at `https://ifg.tax/v1/mcp` (Streamable HTTP, OAuth 2.1 with PKCE). Eight tools: `search_authority`, `get_authority`, `browse_instrument`, `cross_border_sources`, `changes_since`, `check_sources`, `coverage` (all read-only), and `report_issue` (submits a suspected source discrepancy without client facts).
+- **Skill `tax-research`** (`/ifg:tax-research`): research workflow covering European domestic statutes, cross-border treaty and MLI layers, customs EBTI rulings, dated reading, verbatim quote verification, and gap transparency.
 - **Skill `setup`** (`/ifg:setup`): sign-in and connection check.
 
-After installing, connect IFG once: **Customize -> Connectors -> IFG -> Connect** on claude.ai (https://claude.ai/customize/connectors), or `/mcp` in Claude Code. An IFG account is required: 7-day free trial, no card required; when it ends, access simply stops unless you subscribe.
+After installing, connect IFG once: **Customize -> Connectors -> IFG -> Connect** on claude.ai (https://claude.ai/customize/connectors), or `/mcp` in Claude Code. An IFG account is required (7-day free trial, no card required; when it ends, access simply stops unless you subscribe).
 
 - Website: https://ifg.tax
 - Connect guide: https://ifg.tax/connect
@@ -27,12 +27,12 @@ After installing, connect IFG once: **Customize -> Connectors -> IFG -> Connect*
 - Terms: https://ifg.tax/terms-and-conditions
 - Support: contact@ifg.tax
 
-IFG is a documentary infrastructure: the professional and their assistant remain responsible for the legal analysis and conclusion.
+IFG is a documentary infrastructure: the professional and their assistant remain responsible for legal analysis and conclusions.
 
 ---
 
 # IFG pour Claude
 
-**Le droit fiscal et douanier européen pour votre IA.** Les textes officiels à la date du fait générateur, avec statut d'applicabilité, versions datées et lien cliquable vers l'éditeur officiel, pour **33 pays européens** (les **27 États membres de l'Union européenne** et l'outre-mer français, la **Suisse** et ses 26 cantons, l'**Allemagne** et ses 16 Länder, la **Belgique** et ses régions, le **Royaume-Uni**, la **Norvège**, **Monaco**, **Andorre** et ses paroisses, et le **Liechtenstein**), **3 617 conventions fiscales bilatérales et avenants** (avec effets MLI impôt par impôt), le **droit de l'Union européenne**, les commentaires du **Modèle OCDE**, le **Modèle ONU** et **plus de 1,06 million de renseignements tarifaires contraignants douaniers européens et britanniques (RTC / EBTI)**.
+**Le droit fiscal et douanier européen, en vigueur à la date des faits.** Les textes primaires à la date du fait générateur, avec statut d'applicabilité, versions passées et effets à venir, contrôle des citations mot pour mot et lien cliquable vers l'éditeur source : États membres de l'Union européenne (dont l'outre-mer français), Suisse et cantons, Allemagne et Länder, Belgique et régions, Royaume-Uni, Norvège, Monaco, Andorre et Liechtenstein, conventions fiscales bilatérales et avenants (effets MLI impôt par impôt), droit de l'Union européenne, commentaires du Modèle OCDE, Modèle ONU et renseignements tarifaires contraignants douaniers européens (RTC / EBTI).
 
-IFG est une base de recherche documentaire : il fournit les textes officiels via 8 outils MCP (dont `cross_border_sources` et `check_sources`), l'analyse reste la vôtre. Après l'installation, connectez IFG une fois : **Personnaliser -> Connecteurs -> IFG -> Connecter** sur claude.ai (https://claude.ai/customize/connectors), ou `/mcp` dans Claude Code. Essai gratuit de 7 jours, sans carte bancaire : à la fin de l'essai, sans abonnement, l'accès s'arrête simplement sans frais. Site : https://ifg.tax · Contact : contact@ifg.tax
+IFG fournit et contrôle les textes via 8 outils MCP (dont `cross_border_sources` et `check_sources`), l'analyse reste la vôtre. Après l'installation, connectez IFG une fois : **Personnaliser -> Connecteurs -> IFG -> Connecter** sur claude.ai (https://claude.ai/customize/connectors), ou `/mcp` dans Claude Code. Essai gratuit de 7 jours sans carte bancaire. Site : https://ifg.tax · Contact : contact@ifg.tax
