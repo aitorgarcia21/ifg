@@ -1,4 +1,6 @@
 # IFG: European Tax Law MCP Server & API
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aitorgarcia21-ifg-7d637b41/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aitorgarcia21-ifg-7d637b41)
+
 
 **Tax is code.** IFG brings together and links current and historical tax and customs sources across Europe, versioned to the day and delivered directly where you work: on the web, inside your AI assistant, or programmatically inside your own software.
 
