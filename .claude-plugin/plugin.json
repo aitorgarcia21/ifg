@@ -1,7 +1,7 @@
 {
   "name": "ifg-tax",
   "displayName": "IFG European Tax Law",
-  "version": "2.0.15",
+  "version": "2.0.16",
   "description": "Tax research in 33 countries. Read tax codes and tax treaties by date. Check UK VAT, withholding tax or dividendbelasting.\nDroit fiscal. Vérifiez la fiscalité française des dividendes dans le BOFiP et les conventions fiscales.\nFind VAT rules (TVA, IVA in Italia, btw, moms, DPH, áfa), tax law (fisco, Steuerrecht, fiscalidade, skatterett) or taxes (impôts, impuestos, impostos, verot, podatki, impozite, данъци, porezi, davki, maksud, nodokļi, mokesčiai, φόροι).\nSources vary. IFG account required.",
   "author": {
     "name": "IFG (Fiscal.ia SAS)",
