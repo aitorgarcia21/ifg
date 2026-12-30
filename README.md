@@ -18,7 +18,7 @@ A single tax question across Europe rarely sits in one text. It combines domesti
 - **Cross-border assembly**: retrieve domestic statutes of two or three European jurisdictions, the bilateral treaty, MLI dates, EU directives, case law and forms in a single read-only call (`cross_border_sources`).
 - **Mechanical quote verification**: `check_sources` re-reads every cited provision and verifies quoted passages verbatim against the wording in force on the date of the facts, issuing an Ed25519 signed verification receipt.
 - **Transparent gaps**: unpublished or unproven elements are declared explicitly rather than guessed.
-- **European privacy**: hosted exclusively in the European Union, read-only OAuth 2.1 with PKCE, zero retention of client queries or case files.
+- **Privacy**. See [how IFG handles your data](https://ifg.tax/privacy-policy) before connecting your account.
 
 ## Coverage across Europe
 
@@ -105,4 +105,4 @@ The seven links open IFG’s connection guide. Try the sample requests in Claude
 
 **Le droit fiscal européen, versionné au jour près.** IFG rassemble et relie les sources fiscales et douanières, actuelles et historiques, de toute l'Europe (États membres de l'Union européenne dont l'outre-mer français, Suisse et cantons, Allemagne et Länder, Belgique et régions, Royaume-Uni, Norvège, Monaco, Andorre et Liechtenstein, conventions bilatérales avec avenants et effets MLI impôt par impôt, droit de l'UE, OCDE, ONU et RTC douaniers EBTI), accessibles sur le web ([ifg.tax/search](https://ifg.tax/search)), dans votre assistant IA (`https://ifg.tax/v1/mcp`) ou par API JSON ([ifg.tax/api](https://ifg.tax/api)).
 
-Sept outils permettent de consulter les sources et de vérifier les citations. Un huitième sert à signaler une anomalie à IFG, sans données client. L’analyse revient au praticien. Hébergement en Union européenne, zéro conservation des requêtes, essai gratuit de 7 jours sans carte bancaire. Site : [ifg.tax](https://ifg.tax) · Contact : contact@ifg.tax
+Sept outils permettent de consulter les sources et de vérifier les citations. Un huitième sert à signaler une anomalie à IFG, sans données client. L’analyse revient au praticien. Consultez la [politique de confidentialité](https://ifg.tax/privacy-policy) avant de connecter votre compte. Essai gratuit de 7 jours sans carte bancaire sur [ifg.tax](https://ifg.tax). Contactez-nous à contact@ifg.tax.
