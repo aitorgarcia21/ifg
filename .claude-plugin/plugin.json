@@ -1,8 +1,8 @@
 {
   "name": "ifg-tax",
   "displayName": "IFG European Tax Law",
-  "version": "2.0.11",
-  "description": "Find tax treaties and national tax laws by date in 33 European countries. Open the official text. For tax research, try “UK VAT on imports”, “fiscalité des dividendes”, “TVA en France”, “conventions fiscales belges”, “Steuerrecht für Grenzgänger”, “impuestos en España”, “IVA in Italia”, “dividendbelasting” or “fiscalidade em Portugal”. Sources vary by country and date. Requires an IFG account.",
+  "version": "2.0.12",
+  "description": "Find tax treaties and national tax laws by date in 33 European countries. Open the official text. For tax research, try “UK VAT on imports”, “withholding tax”, “fiscalité française des dividendes”, “TVA en France”, “conventions fiscales belges”, “Steuerrecht für Grenzgänger”, “impuestos en España”, “IVA in Italia”, “dividendbelasting” or “fiscalidade em Portugal”. Check French tax law (droit fiscal) in the Code général des impôts and BOFiP. Sources vary by country and date. IFG account required.",
   "author": {
     "name": "IFG (Fiscal.ia SAS)",
     "email": "contact@ifg.tax",
