@@ -7,7 +7,7 @@
 - **Developer JSON API**: [ifg.tax/api](https://ifg.tax/api) (200 free test queries with a work email, no credit card required)
 - **Microsoft Marketplace**: [IFG for Microsoft 365 Copilot](https://marketplace.microsoft.com/en-us/product/WA200013749?tab=Overview)
 
-IFG is a read-only documentary infrastructure: it retrieves exact primary wording at the date of the facts, connects every instrument that amends, completes or interprets it, and mechanically verifies citations. Legal analysis stays with the practitioner.
+Seven read-only tools retrieve sources or check citations. A separate tool, `report_issue`, sends a discrepancy report to IFG. Keep client details out of reports. Legal analysis stays with the practitioner.
 
 ## Why IFG
 
@@ -39,9 +39,9 @@ Live publisher-by-publisher coverage, freshness dates and explicitly counted gap
 | `coverage` | Read-only | Inspect live coverage, freshness and declared gaps by publisher |
 | `report_issue` | Feedback | Flag a suspected source discrepancy without sending client facts |
 
-## Connect in 30 seconds
+## Connect to IFG
 
-- **Claude & Claude Code**: open **Customize -> Connectors -> IFG -> Connect** on [claude.ai](https://claude.ai/customize/connectors), or run `/mcp` in Claude Code. This repository also ships the Claude plugin (`.claude-plugin`, `.mcp.json`, and the `tax-research` and `setup` skills).
+- [Add IFG to Claude](https://claude.ai/plugins/id/e06429cf-ee53-4485-8662-b915fcb4a894%40anthropic-plugin-directory) and sign in to IFG when prompted. In Claude Code, run `/mcp`, choose `ifg` and authenticate. The plugin includes the `tax-research` and `setup` skills.
 - **ChatGPT**: install **IFG European Tax Law** from the ChatGPT Apps Directory.
 - **Microsoft 365 Copilot**: install from [Microsoft Marketplace](https://marketplace.microsoft.com/en-us/product/WA200013749?tab=Overview).
 - **Gemini, Mistral & custom MCP clients**: connect to the remote Streamable HTTP endpoint below.
@@ -59,6 +59,39 @@ Live publisher-by-publisher coverage, freshness dates and explicitly counted gap
 
 An IFG account includes a 7-day free trial without a credit card; when it ends, access simply stops unless you subscribe.
 
+## Tax research by language
+
+Select a country and a date. For a treaty, specify both countries. Available sources and dates vary by jurisdiction. Check [coverage](https://ifg.tax/status) before relying on a text.
+
+The seven links open IFG’s connection guide. Try the sample requests in Claude after connecting IFG. Check the wording and dates against each official source.
+
+| Language | What you can look up | Example request in Claude |
+| --- | --- | --- |
+| [Français](https://ifg.tax/connect?lang=fr) | **Fiscalité européenne**. Fiscaliste, avocat ou expert-comptable, retrouvez les textes officiels sur les impôts, la TVA et les conventions fiscales à la date de votre choix. | Retrouve l’article sur les dividendes de la convention fiscale France-Luxembourg au 1er juin 2024, avec son lien officiel. |
+| [English](https://ifg.tax/connect?lang=en) | **European Tax Law**. Check domestic tax law, VAT and tax treaties for a chosen date. Tax advisers and lawyers can follow each citation to the official source. | Show me the official UK and Irish VAT rules for imports on 1 January 2025. |
+| [Deutsch](https://ifg.tax/connect?lang=de) | **Europäisches Steuerrecht**. Steuerberater finden amtliche Quellen zu Steuern, Umsatzsteuer und Doppelbesteuerungsabkommen für den gewählten Stichtag. | Zeige mir die amtlichen Vorschriften zur Besteuerung von Grenzgängern zwischen Deutschland und der Schweiz am 1. Januar 2025. |
+| [Español](https://ifg.tax/connect?lang=es) | **Fiscalidad europea**. Como asesor fiscal, consulta las fuentes oficiales sobre impuestos, IVA y convenios de doble imposición para la fecha que elijas. | Busca el artículo sobre dividendos del convenio fiscal entre España y Portugal a 1 de enero de 2025. |
+| [Italiano](https://ifg.tax/connect?lang=it) | **Fisco e diritto tributario**. Il commercialista può consultare le fonti ufficiali su imposte, IVA e convenzioni contro le doppie imposizioni per la data scelta. | Trova il testo ufficiale delle norme italiane sull’IVA all’importazione al 1° gennaio 2025. |
+| [Nederlands](https://ifg.tax/connect?lang=nl) | **Europees belastingrecht**. Zoek als belastingadviseur in officiële bronnen over belastingen, btw en belastingverdragen. Controleer welke tekst op de gekozen datum gold. | Zoek het artikel over pensioenen in het belastingverdrag tussen Nederland en België op 1 januari 2025. |
+| [Português](https://ifg.tax/connect?lang=pt) | **Fiscalidade europeia**. Consulte as fontes oficiais sobre impostos, IVA e convenções para evitar a dupla tributação. Verifique a redação aplicável na data escolhida. | Mostra o texto oficial das regras de residência fiscal em Portugal em 1 de janeiro de 2025. |
+| Català | **Fiscalitat d’Andorra i d’Europa**. Com a assessor fiscal, consulta les fonts oficials sobre impostos, IGI i convenis per evitar la doble imposició en la data que triïs. | Mostra’m la normativa de l’IGI d’Andorra vigent l’1 de gener de 2025. |
+| Norsk bokmål | **Europeisk skatterett**. Finn offisielle kilder om skatt, merverdiavgift (MVA) og skatteavtaler. Sjekk hvilken ordlyd som gjaldt på datoen du velger. | Finn de norske reglene om merverdiavgift ved innførsel per 1. januar 2025. |
+| Svenska | **Europeisk skatterätt**. Hitta officiella källor om skatt, moms och skatteavtal. Kontrollera vilken lydelse som gällde det datum du väljer. | Visa de svenska reglerna om skatt på utdelning den 1 januari 2025. |
+| Dansk | **Europæisk skatteret**. Find officielle kilder om skat, moms og dobbeltbeskatningsoverenskomster. Se den ordlyd, der gjaldt på den valgte dato. | Find de danske regler om moms på import pr. 1. januar 2025. |
+| Suomi | **Eurooppalainen vero-oikeus**. Etsi virallisia lähteitä verotuksesta, arvonlisäverosta (ALV) ja verosopimuksista. Tarkista valitsemanasi päivänä voimassa ollut sanamuoto. | Näytä Suomessa 1.1.2025 voimassa olleet osinkojen verotusta koskevat säännökset. |
+| Polski | **Europejskie prawo podatkowe**. Sprawdź oficjalne źródła dotyczące podatków, VAT i umów o unikaniu podwójnego opodatkowania. Znajdź brzmienie przepisów na wybrany dzień. | Pokaż polskie przepisy o VAT od importu towarów obowiązujące 1 stycznia 2025 r. |
+| Čeština | **Evropské daňové právo**. Vyhledejte oficiální zdroje k daním, DPH a smlouvám o zamezení dvojího zdanění. Ověřte si znění předpisů k vybranému datu. | Najdi česká pravidla pro zdanění dividend platná k 1. lednu 2025. |
+| Slovenčina | **Európske daňové právo**. Vyhľadajte oficiálne zdroje o daniach, DPH a zmluvách o zamedzení dvojitého zdanenia. Overte si znenie predpisov k zvolenému dátumu. | Vyhľadaj slovenské predpisy o DPH pri dovoze tovaru k 1. januáru 2025. |
+| Magyar | **Európai adójog**. Keressen hivatalos forrásokat az adózásról, az áfáról és a kettős adóztatást elkerülő egyezményekről. Ellenőrizze a kiválasztott napon hatályos szöveget. | Mutasd meg az osztalék adózására vonatkozó, 2025. január 1-jén hatályos magyar jogszabályokat. |
+| Română | **Fiscalitate europeană**. Consultați sursele oficiale privind impozitele, TVA și convențiile de evitare a dublei impuneri. Verificați textul aplicabil la data aleasă. | Arată-mi regulile privind impozitarea dividendelor în România la 1 ianuarie 2025. |
+| Български | **Европейско данъчно право**. Намерете официални източници за данъците, ДДС и спогодбите за избягване на двойното данъчно облагане. Проверете текста към избраната дата. | Покажи ми разпоредбите за ДДС при внос в България към 1 януари 2025 г. |
+| Hrvatski | **Europsko porezno pravo**. Pronađite službene izvore o porezima, PDV-u i ugovorima o izbjegavanju dvostrukog oporezivanja. Provjerite tekst propisa na odabrani datum. | Pronađi hrvatske propise o oporezivanju dividendi koji su vrijedili 1. siječnja 2025. |
+| Slovenščina | **Evropsko davčno pravo**. Poiščite uradne vire o davkih, DDV in konvencijah o izogibanju dvojnega obdavčevanja. Preverite besedilo, ki je veljalo na izbrani dan. | Poišči slovenske predpise o DDV pri uvozu blaga, ki so veljali 1. januarja 2025. |
+| Eesti | **Euroopa maksuõigus**. Leidke ametlikke allikaid maksude, käibemaksu ja topeltmaksustamise vältimise lepingute kohta. Kontrollige valitud kuupäeval kehtinud sõnastust. | Näita Eestis 1. jaanuaril 2025 kehtinud dividendide maksustamise sätteid. |
+| Latviešu | **Eiropas nodokļu tiesības**. Atrodiet oficiālos avotus par nodokļiem, PVN un nodokļu konvencijām. Pārbaudiet, kura redakcija bija spēkā izvēlētajā datumā. | Atrodi Latvijas tiesību normas par PVN preču importam, kas bija spēkā 2025. gada 1. janvārī. |
+| Lietuvių | **Europos mokesčių teisė**. Raskite oficialius šaltinius apie mokesčius, PVM ir dvigubo apmokestinimo išvengimo sutartis. Patikrinkite pasirinktą dieną galiojusią redakciją. | Rask 2025 m. sausio 1 d. Lietuvoje galiojusias dividendų apmokestinimo nuostatas. |
+| Ελληνικά | **Ευρωπαϊκό φορολογικό δίκαιο**. Αναζητήστε επίσημες πηγές για τη φορολογία, τον ΦΠΑ και τις συμβάσεις αποφυγής διπλής φορολογίας. Ελέγξτε το κείμενο που ίσχυε την ημερομηνία που επιλέξατε. | Βρες τις διατάξεις για τη φορολόγηση των μερισμάτων που ίσχυαν στην Ελλάδα την 1η Ιανουαρίου 2025. |
+
 ## Guides and Resources
 
 - Web platform: [ifg.tax](https://ifg.tax) · [Public search](https://ifg.tax/search) · [Case studies](https://ifg.tax/cas) · [Weekly tax watch](https://ifg.tax/veille)
@@ -72,4 +105,4 @@ An IFG account includes a 7-day free trial without a credit card; when it ends, 
 
 **Le droit fiscal européen, versionné au jour près.** IFG rassemble et relie les sources fiscales et douanières, actuelles et historiques, de toute l'Europe (États membres de l'Union européenne dont l'outre-mer français, Suisse et cantons, Allemagne et Länder, Belgique et régions, Royaume-Uni, Norvège, Monaco, Andorre et Liechtenstein, conventions bilatérales avec avenants et effets MLI impôt par impôt, droit de l'UE, OCDE, ONU et RTC douaniers EBTI), accessibles sur le web ([ifg.tax/search](https://ifg.tax/search)), dans votre assistant IA (`https://ifg.tax/v1/mcp`) ou par API JSON ([ifg.tax/api](https://ifg.tax/api)).
 
-IFG fournit les textes datés et vérifie mécaniquement les citations via huit outils MCP en lecture seule ; l'analyse juridique reste celle du praticien. Hébergement en Union européenne, zéro conservation des requêtes, essai gratuit de 7 jours sans carte bancaire. Site : [ifg.tax](https://ifg.tax) · Contact : contact@ifg.tax
+Sept outils permettent de consulter les sources et de vérifier les citations. Un huitième sert à signaler une anomalie à IFG, sans données client. L’analyse revient au praticien. Hébergement en Union européenne, zéro conservation des requêtes, essai gratuit de 7 jours sans carte bancaire. Site : [ifg.tax](https://ifg.tax) · Contact : contact@ifg.tax

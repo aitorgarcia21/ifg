@@ -1,8 +1,8 @@
 {
   "name": "ifg-tax",
   "displayName": "IFG European Tax Law",
-  "version": "2.0.10",
-  "description": "European tax and customs law in force at the date of the facts for tax advisers, lawyers, accountants, and corporate teams: exact statutory wording, applicability status, historical and future versions, treaties with MLI effects, EU directives, doctrine, case law, and EBTI customs rulings, with verified quotes and source links. Requires an IFG account.",
+  "version": "2.0.11",
+  "description": "Find tax treaties and national tax laws by date in 33 European countries. Open the official text. For tax research, try “UK VAT on imports”, “fiscalité des dividendes”, “TVA en France”, “conventions fiscales belges”, “Steuerrecht für Grenzgänger”, “impuestos en España”, “IVA in Italia”, “dividendbelasting” or “fiscalidade em Portugal”. Sources vary by country and date. Requires an IFG account.",
   "author": {
     "name": "IFG (Fiscal.ia SAS)",
     "email": "contact@ifg.tax",
@@ -40,6 +40,30 @@
     "united-kingdom",
     "norway",
     "eu-law",
-    "oecd"
+    "oecd",
+    "fiscalité",
+    "impuestos",
+    "fisco",
+    "belastingen",
+    "fiscalidade",
+    "fiscalitat",
+    "skatterett",
+    "skatterätt",
+    "skatteret",
+    "verotus",
+    "prawo podatkowe",
+    "daňové právo",
+    "adózás",
+    "fiscalitate",
+    "данъчно право",
+    "porezno pravo",
+    "davčno pravo",
+    "maksuõigus",
+    "nodokļu tiesības",
+    "mokesčių teisė",
+    "φορολογία",
+    "tva",
+    "iva",
+    "btw"
   ]
 }
