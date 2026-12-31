@@ -1,4 +1,4 @@
-# IFG: European Tax Law MCP Server & API
+# IFG Tax Law MCP Server & API
 
 **Tax is code.** IFG brings together and links current and historical tax and customs sources across Europe, versioned to the day and delivered directly where you work: on the web, inside your AI assistant, or programmatically inside your own software.
 
@@ -45,8 +45,8 @@ Live publisher-by-publisher coverage, freshness dates and explicitly counted gap
 
 ## Connect to IFG
 
-- [Add IFG to Claude](https://claude.ai/plugins/id/e06429cf-ee53-4485-8662-b915fcb4a894%40anthropic-plugin-directory) and sign in to IFG when prompted. In Claude Code, run `/mcp`, choose `ifg` and authenticate. The plugin includes the `tax-research` and `setup` skills.
-- **ChatGPT**: install **IFG European Tax Law** from the ChatGPT Apps Directory.
+- [Add IFG Tax Law to Claude](https://claude.ai/plugins/id/e06429cf-ee53-4485-8662-b915fcb4a894%40anthropic-plugin-directory) and sign in to IFG when prompted. In Claude Code, run `/mcp`, choose `ifg` and authenticate. The plugin includes the `tax-research` and `setup` skills.
+- [Add IFG Tax Law to ChatGPT](https://chatgpt.com/plugins/ifg).
 - **Microsoft 365 Copilot**: install from [Microsoft Marketplace](https://marketplace.microsoft.com/en-us/product/WA200013749?tab=Overview).
 - **Gemini, Mistral & custom MCP clients**: connect to the remote Streamable HTTP endpoint below.
 
